@@ -1,7 +1,8 @@
 #Name
 #Class
 #date
----------------------------------------------------------------------------------------------------------------------------------------------------------------------
+#---------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
 # DO NOT EDIT
 names = []
 num = []
@@ -9,7 +10,7 @@ alph = []
 # end
 
 def get_names():
-    # User name input
+    # User name input for the names list
     """Doc string here"""
     # Add your code by replacing pass
     pass
@@ -30,7 +31,7 @@ def alph_lst():
 def main():
     """ Add Your DocString Here """
     
-    #TODO: Add you own code here
+    #TODO: Add you own code here, print out the lists
  
  
 #DO NOT MOTIFY ANYTHING BELOW THIS LINE:
