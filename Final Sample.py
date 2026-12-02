@@ -1,7 +1,7 @@
 # Aline Valenzuela-Lucero
 # CSC 110 - 01
 # 11/28/2026
----------------------------------------------------------------------------------------------------------------------------------------------------------------------
+#---------------------------------------------------------------------------------------------------------------------------------------------------------------------
 # DO NOT EDIT
 names = []
 num = []
@@ -13,6 +13,16 @@ def get_names():
     """Doc string here"""
     # Add your code by replacing pass
     
+    keep_going = "Y"
+    while keep_going == "Y":
+        nombres = input("Please give me a name, no spaces please:" )
+        if " " in nombres:
+            print("I said no spaces")
+            continue
+        else:
+            names.append(nombres)
+            keep_going = input("Continue? Y/N:" )
+    return names
 
 def lst_num():
     # Count names and add numbers into an empty list
@@ -31,7 +41,7 @@ def main():
     """ Add Your DocString Here """
     
     #TODO: Add you own code here
- 
+    print(get_names())
  
 #DO NOT MOTIFY ANYTHING BELOW THIS LINE:
 #_______________________________________
