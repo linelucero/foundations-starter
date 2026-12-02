@@ -24,7 +24,7 @@ Task 2: lst_num:
     1.Begin by creating an empty List For numbers
     2.Using an operator, count the how many names are In the name List
     3.Add the numbers (1,2,3) of the names into a List followed by a period
-        - example: If there are 5 names then add (1.,2.,...5.) to the List
+        - example: If there are 5 names then add (1.,2.,...5.) to the List, For this Homework, do Not worry about making sure the order Is correct, just Input it In order
     4. Print the given List to insure it All worked In the Main Function
 
 Task 3: alph_lst:

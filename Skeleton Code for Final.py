@@ -9,6 +9,7 @@ num = []
 alph = []
 # end
 
+#hint: dont forget to make your list changes global so that they can be seen on main function...
 def get_names():
     # User name input for the names list
     """Doc string here"""
