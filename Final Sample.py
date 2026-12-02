@@ -32,13 +32,16 @@ def lst_num():
     #Add your code by replacing pass
     
     print("Amount of names are in the list:", len(names))
-    #Keep working on excluding anything not a digit with a period
     keep_going = "Y"
     
     while keep_going == "Y":
         numeros = input("Please give me numbers one by one of how many names you inserted in (1.) form:" )
-        num.append(numeros)
-        keep_going = input("Continue? Y/N:" )
+        if numeros != numeros.isdigit() and not numeros.endswith("."):
+            print("That aint the format I told you")
+            continue
+        else:
+            num.append(numeros)
+            keep_going = input("Continue? Y/N:" )
             
     return num
 
