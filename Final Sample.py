@@ -8,6 +8,7 @@ num = []
 alph = []
 # end
 
+#hint: dont forget to make your list changes global so that they can be seen on main function...
 def get_names():
     # User name input
     """Doc string here"""
@@ -49,7 +50,11 @@ def alph_lst():
     # Sort the given names in the list and concatenate them with their number position ex) 1.Layne
     """Doc string here"""
     #Add your code by replacing pass
-
+    for idx in range(len(names)): #checks every word in the list
+        for word in range(len(names) + 1): #checks and loops through all the names
+            if names[word][0] > names[word + 1][0] > names[word + 2][0]: # compares the first letter for the given names and checks which is lower (lower goes down the alphabet)
+                names[word], names[word + 1], names[word + 2] = names[word + 2], names[word + 1], names[word]
+                return names
 
 
 def main():
@@ -58,7 +63,7 @@ def main():
     #TODO: Add you own code here
     print(get_names()) #prints the result of the get_names function which is the names list
     print(lst_num()) #prints the result of the lst_num function which is the num list
-    
+    print(alph_lst())
 #DO NOT MOTIFY ANYTHING BELOW THIS LINE:
 #_______________________________________
     
