@@ -36,7 +36,7 @@ def lst_num():
     keep_going = "Y" #makes the initial condition for the while loop true so that it starts
     
     while keep_going == "Y": #while loop that accepts the initial condition and only if it remains Y from user input
-        numeros = input("Please give me numbers one by one of how many names you inserted in (1.) form:" ) #variable in which to store the user input
+        numeros = input("Please give me numbers one by one of how many names you inserted in (1.) form, numerical order:" ) #variable in which to store the user input
         if numeros != numeros.isdigit() and not numeros.endswith("."): # Conditional that will not accept any value that is not a digit and that doesnt end with a period
             print("Incorrect format, try again")
             continue #will have the user redo until they get it right
@@ -50,11 +50,12 @@ def alph_lst():
     # Sort the given names in the list and concatenate them with their number position ex) 1.Layne
     """Doc string here"""
     #Add your code by replacing pass
-    for idx in range(len(names)): #checks every word in the list
-        for word in range(len(names) + 1): #checks and loops through all the names
-            if names[word][0] > names[word + 1][0] > names[word + 2][0]: # compares the first letter for the given names and checks which is lower (lower goes down the alphabet)
-                names[word], names[word + 1], names[word + 2] = names[word + 2], names[word + 1], names[word]
-                return names
+    names.sort()
+    for i in range(len(names)):
+        for j in range(len(num)):
+            if i == j:
+                alph.append(str(num[j] + names[i]))
+    return alph
 
 
 def main():

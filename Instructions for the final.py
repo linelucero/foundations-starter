@@ -15,7 +15,7 @@ Task 1: get_names:
     1.Begin by creating an empty List, one In which you will be putting In names
     2.Using a loop, the user should be asked to give names In which:
         - Any name With spaces will be rejected And do Not worry about capitalizing
-        - A minimum of 4-5 names will be needed For this activity
+        - A minimum of 3 names will be needed For this activity
         - They should All be asked to be inserted into the empty List
         - At the end of the loop, the user should be prompted If they want to Continue
     3.Print the given List to insure it All worked In the Main Function
