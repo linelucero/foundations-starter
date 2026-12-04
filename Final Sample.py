@@ -9,9 +9,12 @@ alph = []
 # end
 
 #hint: dont forget to make your list changes global so that they can be seen on main function...
+
 def get_names():
     # User name input
     """Doc string here"""
+    # Use the list named names for this task
+    #Keep in mind, a minimum of three names is needed
     # Add your code by replacing pass
     
     keep_going = "Y" #makes the initial condition for the while loop true so that it starts
@@ -50,12 +53,12 @@ def alph_lst():
     # Sort the given names in the list and concatenate them with their number position ex) 1.Layne
     """Doc string here"""
     #Add your code by replacing pass
-    names.sort()
-    for i in range(len(names)):
-        for j in range(len(num)):
-            if i == j:
-                alph.append(str(num[j] + names[i]))
-    return alph
+    names.sort() # Sorts names by alphabetical order
+    for i in range(len(names)): # Index for the whole range in names, starting at 0 and stopping at the last name 
+        for j in range(len(num)): # Index for the whole range in numbers, starting at 0 and stopping at the last name
+            if i == j: # Matches index 0 of names to that of index 0 of numbers, and so forth
+                alph.append(str(num[j] + names[i])) # appends the corresponding indexes as a string, and adds them to the alph list
+    return alph # returns alph list to the main function to use
 
 
 def main():
