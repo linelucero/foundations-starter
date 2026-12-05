@@ -35,3 +35,7 @@ Task 3: alph_lst:
     3. Concatenate the number first then the name ex. (1.Layne, 2.Sean)
     4. Add this concatenation to the alph List
     5. Print the List In the Main Function
+
+Reminder:
+    - Fill out All the docstrings For All functions
+    - Comment your lines of code

@@ -36,6 +36,8 @@ def alph_lst():
 
 
 def main():
+    #Print your lists here
+    
     """ Add Your DocString Here """
     
     #TODO: Add you own code here, print out the lists
