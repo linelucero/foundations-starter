@@ -39,3 +39,4 @@ Task 3: alph_lst:
 Reminder:
     - Fill out All the docstrings For All functions
     - Comment your lines of code
+    - Plan your code before you begin writting it
